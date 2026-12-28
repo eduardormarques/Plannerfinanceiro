@@ -1,0 +1,23 @@
+* { box-sizing: border-box; }
+body { font-family: Arial, Helvetica, sans-serif; margin: 0; color: #1f2937; background: #f9fafb; }
+header { background: #064e3b; color: #fff; padding: 24px; }
+header h1 { margin: 0 0 6px; }
+header p { margin: 0; color: #a7f3d0; }
+main { max-width: 820px; margin: 24px auto; padding: 0 16px; }
+#resumo { font-size: 1.1rem; font-weight: bold; }
+.positivo { color: #047857; }
+.negativo { color: #b91c1c; }
+form { display: flex; flex-wrap: wrap; gap: 8px; }
+input, select, button { padding: 10px; border: 1px solid #d1d5db; border-radius: 8px; font-size: 1rem; }
+#descricao { flex: 2; min-width: 200px; }
+#valor { flex: 1; min-width: 120px; }
+button { background: #059669; color: #fff; border: none; cursor: pointer; }
+button:hover, button:focus-visible { background: #047857; }
+#erro { color: #b91c1c; min-height: 1.2em; }
+#lista, #categorias { list-style: none; padding: 0; }
+#lista li { background: #fff; border: 1px solid #e5e7eb; border-radius: 12px;
+            padding: 12px 16px; margin-bottom: 8px; display: flex;
+            justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+#lista button { background: #fff; color: #b91c1c; border: 1px solid #fecaca; padding: 6px 10px; }
+footer { text-align: center; padding: 24px 16px; color: #6b7280; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }

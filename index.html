@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Planner financeiro pessoal: receitas, despesas, categorias e saldo do mês. Projeto de estudo de Eduardo Rodrigues Marques.">
+  <title>Planner Financeiro — Eduardo Marques</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Planner Financeiro</h1>
+    <p>Controle simples de receitas e despesas do mês. Os dados ficam salvos no seu navegador.</p>
+  </header>
+
+  <main>
+    <p id="resumo" aria-live="polite"></p>
+
+    <form id="form-lancamento">
+      <label class="sr-only" for="descricao">Descrição</label>
+      <input id="descricao" type="text" placeholder="Descrição (ex.: Salário, Mercado)" required maxlength="80">
+      <label class="sr-only" for="valor">Valor em reais</label>
+      <input id="valor" type="text" inputmode="decimal" placeholder="Valor (ex.: 150,00)" required>
+      <label class="sr-only" for="tipo">Tipo</label>
+      <select id="tipo">
+        <option value="despesa">Despesa</option>
+        <option value="receita">Receita</option>
+      </select>
+      <label class="sr-only" for="categoria">Categoria</label>
+      <select id="categoria">
+        <option>Moradia</option><option>Alimentação</option><option>Transporte</option>
+        <option>Saúde</option><option>Lazer</option><option>Educação</option><option>Outros</option>
+      </select>
+      <label class="sr-only" for="data">Data</label>
+      <input id="data" type="date">
+      <button type="submit">Adicionar</button>
+    </form>
+    <p id="erro" role="alert"></p>
+
+    <label>Mês:
+      <input id="mes" type="month">
+    </label>
+
+    <h2>Despesas por categoria</h2>
+    <ul id="categorias"></ul>
+
+    <h2>Lançamentos do mês</h2>
+    <ul id="lista"></ul>
+  </main>
+
+  <footer>
+    <p>Projeto de estudo de <a href="https://github.com/eduardormarques">Eduardo Rodrigues Marques</a> · HTML, CSS e JavaScript puro.</p>
+  </footer>
+
+  <script src="assets/js/logica.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
