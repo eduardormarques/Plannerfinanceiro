@@ -1,4 +1,5 @@
-// Lógica pura do Planner Financeiro — testável no Node e no navegador.
+// Regras financeiras puras: validação, saldo e agrupamentos.
+// A tela fica no app.js, aqui só entra conta.
 (function (global) {
   "use strict";
 

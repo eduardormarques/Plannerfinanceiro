@@ -1,58 +1,35 @@
-# Planner Financeiro
+# Planner financeiro
 
-> Projeto de estudo de [Eduardo Rodrigues Marques](https://github.com/eduardormarques), em transição do suporte técnico para o desenvolvimento de software.
+Controle de gastos pessoais que roda inteiro no navegador. Você lança receitas e despesas com descrição, valor, categoria e data, e ele mostra o saldo do mês, os totais e quanto foi para cada categoria. Dá para navegar entre os meses e apagar lançamento errado. Tudo fica no `localStorage`, nenhum dado sai do seu computador.
 
-## O que faz
-Controle financeiro pessoal simples e funcional, direto no navegador:
-- registro de **receitas e despesas** com descrição, valor, categoria e data;
-- **saldo do mês** calculado automaticamente, com totais de receitas e despesas;
-- **despesas agrupadas por categoria** (Moradia, Alimentação, Transporte, Saúde, Lazer, Educação, Outros);
-- navegação por mês e exclusão de lançamentos;
-- valores formatados em **R$** e dados salvos no navegador (`localStorage`).
+Começou como uma necessidade minha de enxergar para onde o dinheiro estava indo e virou um projeto web completo para praticar JavaScript: formulário com validação, cálculo com dinheiro sem erro de centavo, agrupamento por categoria e filtro por mês. Valor monetário eu trato em centavos por dentro e só formato em reais na hora de mostrar, usando o `Intl.NumberFormat`. Aprendi isso depois de ver saldo com dízima infinita em outro exercício.
 
-## Por que criei
-Queria uma ferramenta prática para acompanhar meus próprios gastos mês a mês — e um projeto web completo para praticar JavaScript: formulários, validação, cálculos monetários e persistência.
+## Usando
 
-## Tecnologias
-- HTML5, CSS3 e JavaScript puro (sem frameworks)
-- Lógica financeira separada da interface (`assets/js/logica.js`), testável no Node
-- Formatação monetária com `Intl.NumberFormat` (pt-BR/BRL)
-- Testes automatizados com `node:test`
+Abra o `index.html`, cadastre uma receita e algumas despesas e acompanhe o saldo. As categorias são Moradia, Alimentação, Transporte, Saúde, Lazer, Educação e Outros.
 
-## Como usar
-Abra o arquivo `index.html` no navegador, adicione receitas e despesas e acompanhe o saldo do mês.
+## Testes
 
-## Como testar
 ```bash
 node --test "tests/*.test.js"
 ```
-São 6 testes cobrindo validação de lançamentos, saldo, totais, agrupamento por categoria, filtro por mês e formatação em reais.
 
-## Estrutura de pastas
+6 testes cobrindo validação de lançamento, saldo, totais, agrupamento por categoria, filtro por mês e formatação em reais. A lógica fica separada da tela em `assets/js/logica.js`, então os testes rodam no Node sem navegador.
+
+## Estrutura
+
 ```
-Plannerfinanceiro/
-├── index.html
-├── assets/
-│   ├── css/
-│   │   └── style.css
-│   └── js/
-│       ├── logica.js   # regras financeiras puras (testáveis)
-│       └── app.js      # interface e localStorage
-├── tests/
-│   └── logica.test.js
-└── README.md
+index.html
+assets/css/style.css
+assets/js/logica.js   regras financeiras
+assets/js/app.js      interface e localStorage
+tests/logica.test.js
 ```
 
-## O que aprendi
-Cálculos monetários com arredondamento em centavos, agrupamento de dados, filtros por período, validação de formulários e testes automatizados.
+## Próximos passos que eu quero fazer
 
-## Próximos passos
-- Gráfico de despesas por categoria.
-- Exportar lançamentos em CSV.
-- Metas de economia por mês.
+Gráfico de despesas por categoria, exportação em CSV e uma meta de economia por mês com barra de progresso. Nessa ordem, provavelmente.
 
-## Autor
-**Eduardo Rodrigues Marques** — Brasília, DF ·
-[GitHub](https://github.com/eduardormarques) ·
-[LinkedIn](https://www.linkedin.com/in/eduardo-rodrigues-921935234) ·
-eduardowork022381@gmail.com
+---
+
+Eduardo Rodrigues Marques, Brasília/DF. Portfólio completo em [eduardormarques.github.io](https://eduardormarques.github.io/).
